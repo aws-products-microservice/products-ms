@@ -1,0 +1,19 @@
+# Compiled files
+*.js
+*.d.ts
+*.js.map
+dist/
+
+# CDK
+cdk.out/
+.cdk.staging/
+
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
